@@ -1,0 +1,6 @@
+{
+  "name": "Prowider",
+  "description": "Lead generation and automatic distribution platform with PostgreSQL transactional allocation, real-time provider dashboards, and webhook-verified subscriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
